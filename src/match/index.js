@@ -10,9 +10,7 @@ const find = (xs, f) => fromNullable(xs.find(f));
 function evaluate(clauses, value) {
   if (!clauses.length) throw NoClausesProvidedError;
 
-  const matching_clause = clauses.find(([cond]) => matches(value, cond));
-
-  return  find(clauses, ([cond]) => matches(value, cond))
+  return find(clauses, ([cond]) => matches(value, cond))
     .match({
       Some: ([_, fn]) => fn(value),
       None: _ => { throw NoMatchingClauseError }
