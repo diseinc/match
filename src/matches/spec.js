@@ -1,4 +1,4 @@
-const { expect } = require('chai');
+import { expect, describe, it } from 'vitest';
 
 const matches = require('./index');
 const _ = Symbol.for('_');

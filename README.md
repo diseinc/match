@@ -1,13 +1,13 @@
 # Match: Expressive pattern matching in JavaScript
 Match is a small DSL written in JavaScript that allows Erlang/Elixir/Rust-style pattern matching with a legible syntax. It supports matching against wildcards and multiple values, and ultimately resolves to a value. 
 
-It runs both in the browser and via Node, but requires support for ES205+ features. 
+It runs both in the browser and via Node 24+, and requires support for ES2015+ features. 
 
 ## Getting started
 ### Via package manager
 Match is published on https://npmjs.org and can be installed via package managers such as NPM or Yarn. 
 ```bash
-$ npm install @svartkonst/match
+$ npm install @dise/match
 ```
 ### Manual installation
 There is currently no browser-ready, single-file, distribution available, but the package can be downloaded and included via `require` or `import` in a compatible environment. 

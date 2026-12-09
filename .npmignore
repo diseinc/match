@@ -1,0 +1,5 @@
+.github
+.nvmrc
+vitest.config.mjs
+src/spec.js
+src/**/spec.js

@@ -1,9 +1,12 @@
 {
-  "name": "@svartkonst/match",
+  "name": "@dise/match",
   "version": "1.5.0",
   "description": "An expressive pattern-matching DSL",
   "main": "src/index.js",
-  "repository": "https://gitlab.com/svartkonst/match",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diseinc/match.git"
+  },
   "author": "Emil Johnsen <johnsen.emil@gmail.com>",
   "license": "MIT",
   "keywords": [
@@ -14,19 +17,18 @@
     "elixir",
     "rust"
   ],
-  "bugs": "https://gitlab.com/svartkonst/match/issues",
+  "bugs": "https://github.com/diseinc/match/issues",
   "engines": {
-    "node": ">=8.9.0"
+    "node": ">=24"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
   },
   "scripts": {
-    "test": "mocha ./src/spec.js ./src/**/spec.js  --recursive"
-  },
-  "overrides": {
-    "diff": "8.0.4",
-    "serialize-javascript": "7.0.7"
+    "test": "vitest run"
   },
   "devDependencies": {
-    "chai": "^6.2.2",
-    "mocha": "^11.7.5"
+    "vitest": "^5.1.2"
   }
 }
