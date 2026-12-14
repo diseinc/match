@@ -30,5 +30,6 @@
   },
   "devDependencies": {
     "vitest": "^5.1.2"
-  }
+  },
+  "types": "src/index.d.ts"
 }
