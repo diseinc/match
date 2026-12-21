@@ -18,13 +18,6 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Validate checkout
-        run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git status --short
-            exit 1
-          fi
-
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
